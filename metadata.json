@@ -1,0 +1,8 @@
+{
+  "name": "AgriSathi",
+  "description": "Smart Agriculture Management Platform for crop lifecycle tracking, mandi market intelligence, government schemes, knowledge base, and farmer-expert Q&A.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
